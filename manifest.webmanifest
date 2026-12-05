@@ -1,0 +1,1 @@
+{"name": "Satsdelsdetektiven", "short_name": "Satsdelar", "start_url": "./", "display": "standalone", "background_color": "#eef2f6", "theme_color": "#2f4a6d", "lang": "sv", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Satsdelsdetektiven</title>
+  <meta name="description" content="Satslära för åk 7–9: subjekt och predikat, direkt och indirekt objekt, predikatsfyllnad, attribut, huvudsats och bisats – med meningar att undersöka, flytta om och förhöra.">
+  <meta name="theme-color" content="#2f4a6d">
+  <!-- The revision: raise both with every change that goes live; the start screen shows them (core.js) -->
+  <meta name="skolappar:version" content="1">
+  <meta name="skolappar:updated" content="2026-12-05">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <!-- Top left is Kotten's (Skolappar's home button): the bar starts to the right of it (style.css, .bar) -->
+    <header class="bar">
+      <button class="back" id="back" type="button" hidden aria-label="Tillbaka till stationerna">‹ Stationer</button>
+      <span class="score" id="score" aria-live="polite">⭐ 0</span>
+      <button class="icon" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <section class="screen" id="home">
+      <h1>Satsdelsdetektiven</h1>
+      <p class="lead">Förhör meningarna, flytta om dem och ta reda på hur de är byggda – från subjekt och predikat till bisatser.</p>
+      <div class="stations">
+        <button class="station" data-go="sp" type="button"><span class="emoji" aria-hidden="true"><span class="sym r-S">S</span><span class="sym r-P">P</span></span><b>Subjekt och predikat</b><small>frågetestet och V2-regeln</small><em class="reach" id="reach-sp"></em><i id="star-sp"></i></button>
+        <button class="station" data-go="obj" type="button"><span class="emoji" aria-hidden="true">🎁</span><b>Objekten</b><small>direkt och indirekt objekt</small><em class="reach" id="reach-obj"></em><i id="star-obj"></i></button>
+        <button class="station" data-go="pf" type="button"><span class="emoji" aria-hidden="true"><span class="sym r-S">S</span>=<span class="sym r-PF">PF</span></span><b>Predikatsfyllnad</b><small>efter är, blev, heter, verkar</small><em class="reach" id="reach-pf"></em><i id="star-pf"></i></button>
+        <button class="station" data-go="attr" type="button"><span class="emoji" aria-hidden="true">🏷️</span><b>Attribut</b><small>ord som beskriver ett substantiv</small><em class="reach" id="reach-attr"></em><i id="star-attr"></i></button>
+        <button class="station" data-go="bis" type="button"><span class="emoji" aria-hidden="true">🔗</span><b>Huvudsats och bisats</b><small>subjunktioner och inte-testet</small><em class="reach" id="reach-bis"></em><i id="star-bis"></i></button>
+        <button class="station" data-go="quiz" type="button"><span class="emoji" aria-hidden="true">📝</span><b>Läxförhöret</b><small>blandad utmaning, åtta uppgifter</small><em class="reach" id="reach-quiz"></em><i id="star-quiz"></i></button>
+      </div>
+      <p class="facts">Åk 7–9, svenska och svenska som andraspråk. En station tar ungefär fem minuter.</p>
+      <details class="adult">
+        <summary>För dig som är vuxen</summary>
+        <p><b>Lgr22, svenska 7–9:</b> ”Språkliga strukturer och normer. Stavning, meningsbyggnad, styckeindelning och olika typer av textbindning. Ordklasser och satsdelar.” (SV.7-9.1.6)<br>
+          <b>Lgr22, svenska som andraspråk 7–9:</b> ”Språkliga strukturer och normer. Meningsbyggnad och ordföljd på svenska i jämförelse med andra språk eleven kan. Hur orsaks-, konsekvens- och villkorssamband kan formuleras genom olika typer av bisatser. Styckeindelning och textbindning med sambandsmarkörer, referensbindning och tematisk bindning. Skiljetecken, ordklasser, kongruens, tempus, genus och satsdelar samt stavning.” (SVA.7-9.1.6)</p>
+        <p><b>Vad appen tränar:</b> satslära inför ett läxförhör – subjekt och predikat (frågetesten och V2-regeln: det böjda verbet på plats 2), direkt och indirekt objekt (och objektsformerna dem, honom, oss), predikatsfyllnad (skild från objekt och adverbial, och böjd efter subjektet), attribut (fram- och efterställda, och vilket ord de hör till) samt huvudsats och bisats (bisatsinledare, inte-testet och bisatsen som en hel satsdel). Varje station klättrar från Nivå 1 (åk 7) via Nivå 2 (åk 8) och Nivå 3 (åk 9) till Kluring. Läxförhöret blandar allt i skrivprovets stil.</p>
+        <p><b>Hur den fungerar:</b> varje station börjar med en mening att undersöka: eleven markerar satsdelar ord för ord, ställer frågetesten och flyttar en del först för att se att verbet står kvar på plats 2. Eleven gissar först, sedan kommer sex uppgifter. Ledtrådar finns i tre steg, ett fel svar får en förklaring av just det misstaget, missade uppgifter kommer tillbaka som repetition och stationen slutar med ”Det här kan du nu”. Över 110 meningar är skrivna och analyserade för hand; tvetydiga meningar är borttagna. Allt står i text, så appen fungerar med ljudet avstängt. Terminologin är skolgrammatikens; artiklarna en, ett, den, det, de räknas inte som attribut, och ”till” + mottagare (”gav en bok till mig”) tas inte upp eftersom läromedlen beskriver det olika.</p>
+        <p><b>Källor:</b> Svenska Akademiens grammatik (Teleman, Hellberg och Andersson, 1999), Svenska Akademiens språklära (Hultman, 2003) och Skolverkets kursplaner i svenska och svenska som andraspråk (Lgr22).</p>
+        <p><b>Credits:</b> inga röster, bilder eller typsnitt från andra – allt är ritat i koden.</p>
+        <p>Inga konton, ingen reklam, inga uppgifter om barn. Stjärnor och nivåer sparas bara på enheten.</p>
+        <p>Version 1 · uppdaterad 2026-12-05</p>
+      </details>
+      <p class="version" id="version">Version 1 · uppdaterad 2026-12-05</p>
+    </section>
+
+    <!-- The stations: app.js builds the inside of each (level, progress, the task and the model) -->
+    <section class="screen st" id="sp" hidden data-title="Subjekt och predikat"></section>
+    <section class="screen st" id="obj" hidden data-title="Objekten"></section>
+    <section class="screen st" id="pf" hidden data-title="Predikatsfyllnad"></section>
+    <section class="screen st" id="attr" hidden data-title="Attribut"></section>
+    <section class="screen st" id="bis" hidden data-title="Huvudsats och bisats"></section>
+    <section class="screen st nomodel" id="quiz" hidden data-title="Läxförhöret"></section>
+  </main>
+  <script src="core.js"></script>
+  <script src="data.js"></script>
+  <script src="grammar.js"></script>
+  <script src="app.js"></script>
+  <script src="tasks.js"></script>
+</body>
+</html>
